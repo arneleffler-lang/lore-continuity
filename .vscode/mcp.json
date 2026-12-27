@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "lore-continuity": {
+      "type": "http",
+      "url": "https://portionpilot.de/mcp/continuity"
+    }
+  }
+}
