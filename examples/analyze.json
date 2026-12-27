@@ -1,0 +1,5 @@
+{
+  "task":"code", "size":"small", "outcome":"pass",
+  "calls":[{"model":"demo","usage":{"input_tokens":800,"output_tokens":200}}],
+  "budget_tokens":1500, "next_tokens":650
+}
